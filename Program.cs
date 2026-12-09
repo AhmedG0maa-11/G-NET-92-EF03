@@ -469,6 +469,5 @@ namespace EF_Assignment_03
             Console.WriteLine($"Bulk delete of Dropped enrollments affected {affectedRows} row(s).");
         }
 
-
     }
 }
